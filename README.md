@@ -158,3 +158,5 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
 - [docs/methodology.md](docs/methodology.md) — Cleaning rules, spatial join, statistical assumptions, and temporal ML validation
 - [docs/data_dictionary.md](docs/data_dictionary.md) — Raw and derived column definitions with units
 - [docs/kpi_and_dax_reference.md](docs/kpi_and_dax_reference.md) — Real estate KPI formulas and concise Power BI DAX reference measures
+
+Original code, SQL scripts, notebooks, tests, and documentation are licensed under the [MIT License](LICENSE). Third-party datasets in `data/raw/` and OSM-derived district fields in `data/processed/` remain governed by Apache 2.0 and ODbL 1.0 (see [DATA_LICENSE.md](DATA_LICENSE.md)).

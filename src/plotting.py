@@ -70,16 +70,3 @@ def save_mpl(fig: plt.Figure, filename: str, close: bool = False) -> Path:
     if close:
         plt.close(fig)
     return out
-
-
-def format_pln_axis(ax: plt.Axes, axis: str = "x", scale: float = 1e3, suffix: str = "k PLN") -> None:
-    """Format an axis in thousands or millions of PLN."""
-    formatter = mpl.ticker.FuncFormatter(lambda v, _: f"{v / scale:,.0f}" if scale > 1 else f"{v:,.0f}")
-    if axis == "x":
-        ax.xaxis.set_major_formatter(formatter)
-        if suffix and not ax.get_xlabel():
-            ax.set_xlabel(suffix)
-    else:
-        ax.yaxis.set_major_formatter(formatter)
-        if suffix and not ax.get_ylabel():
-            ax.set_ylabel(suffix)
