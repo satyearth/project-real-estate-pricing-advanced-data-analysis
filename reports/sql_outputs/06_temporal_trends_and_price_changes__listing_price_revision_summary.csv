@@ -1,0 +1,5 @@
+persistence_band,listings,share_pct,pct_price_drop,pct_price_increase,avg_price_change_pct,median_final_psqm
+Single month (1),6497,52.62,0.0,0.0,0.0,14835.0
+Short stay (2-3 mo),4118,33.35,16.9,4.83,-0.43,15000.0
+Medium stay (4-6 mo),1301,10.54,25.9,11.15,-0.29,15584.0
+Long stay (7+ mo),432,3.5,13.19,31.71,3.31,16856.0

@@ -1,0 +1,76 @@
+feature,mean_abs_shap_pln
+log_square_meters,81605.12286290544
+square_meters,63489.16483651997
+rooms,40428.47007808828
+centre_distance_km,36861.968717131356
+building_age_ref2024,24252.36221094639
+latitude,17695.402074943122
+build_year,16462.068685172148
+longitude,16081.847003137455
+building_type_apartment_building,12538.03136797291
+college_distance_km,12234.988324308044
+building_type_block_of_flats,11852.16580885454
+area_per_room,11840.366796555203
+has_elevator_num,9749.676638088162
+condition_low,9615.75902962195
+clinic_distance_km,9409.808131512567
+district_Stare Miasto,8676.463398804377
+condition_premium,8527.385151299623
+has_balcony_num,7449.115751104702
+post_office_distance_km,6114.379979782102
+log_poi_count,6025.316252110006
+mean_poi_distance_km,5859.459291894688
+district_Zwierzyniec,5511.918616986007
+pharmacy_distance_km,4521.607828983241
+restaurant_distance_km,4428.988600654789
+district_Prądnik Biały,4322.166668335101
+district_Grzegórzki,4140.08958027583
+poi_count_500m,4064.6221206305495
+building_material_unknown,3652.1590319590387
+floor_count,3303.555598038634
+kindergarten_distance_km,3258.4986232581527
+floor,2126.9307449675857
+district_Podgórze Duchackie,2080.457352133979
+school_distance_km,1861.3759977071131
+amenity_count_feat,1728.5914766091694
+building_material_brick,1563.8801821100685
+missingindicator_is_top_floor_num,1462.2917299678438
+min_poi_distance_km,1421.5397766367207
+relative_floor,1412.8491855654322
+missingindicator_is_ground_floor_num,1370.9062755725274
+building_type_tenement,1301.4140405080345
+has_parking_num,1283.4925305044444
+has_storage_num,1088.3691566351977
+district_Czyżyny,1082.0461246182435
+ownership_condominium,1068.7135101024608
+is_top_floor_num,1049.7277532489386
+building_material_concrete_slab,983.1731164851709
+missingindicator_relative_floor,936.4446110405423
+missingindicator_has_elevator_num,876.258330230996
+missingindicator_floor,769.0354522204548
+district_Krowodrza,689.8358987104623
+ownership_cooperative,511.7973611327907
+condition_not_specified,504.97500117643165
+district_Prądnik Czerwony,460.0104618601583
+district_Podgórze,435.45030165057375
+missingindicator_building_age_ref2024,428.74194483506113
+has_security_num,415.5319965190572
+district_Bieżanów-Prokocim,403.98530385466773
+is_ground_floor_num,372.47875853788076
+missingindicator_build_year,365.01607999426943
+district_Bronowice,337.31791145835484
+building_type_unknown,305.84563414019397
+district_Swoszowice,304.9924151982415
+district_Dębniki,263.07084194499777
+district_Bieńczyce,195.34480686592423
+missingindicator_restaurant_distance_km,139.45766570343582
+district_Nowa Huta,134.67886072830834
+district_Łagiewniki-Borek Fałęcki,95.78839324323813
+missingindicator_floor_count,87.94174200040821
+missingindicator_college_distance_km,40.28411856853916
+district_Wzgórza Krzesławickie,27.257655563774076
+missingindicator_clinic_distance_km,3.9449568089176386
+missingindicator_post_office_distance_km,0.0
+missingindicator_pharmacy_distance_km,0.0
+district_Mistrzejowice,0.0
+ownership_share_ownership,0.0

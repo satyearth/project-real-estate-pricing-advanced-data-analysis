@@ -1,0 +1,4 @@
+ownership,listings,share_pct,median_price_pln,median_psqm,avg_psqm,median_area_sqm,median_build_year,avg_dist_km
+condominium,11568,93.68,750000.0,15092.0,15751.0,50.2,2008.0,4.21
+cooperative,777,6.29,640000.0,13467.0,13593.0,49.0,1978.0,4.98
+share_ownership,3,0.02,748000.0,17810.0,17794.0,42.0,1920.0,0.92

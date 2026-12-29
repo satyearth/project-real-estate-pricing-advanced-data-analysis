@@ -1,0 +1,5 @@
+building_type,listings,share_pct,median_price_pln,avg_price_pln,median_psqm,avg_psqm,psqm_premium_vs_city_pct,median_area_sqm,median_build_year,avg_dist_km
+apartment_building,1982,16.05,899000.0,1018200.0,17782.0,18284.0,18.56,52.0,2018.0,3.55
+tenement,1557,12.61,915000.0,1073452.0,17000.0,17284.0,13.35,56.0,1920.0,1.55
+unknown,2115,17.13,749900.0,833183.0,14969.0,15383.0,-0.19,50.2,2014.0,4.54
+block_of_flats,6694,54.21,690000.0,731655.0,14187.0,14510.0,-5.41,49.3,2000.0,5.0

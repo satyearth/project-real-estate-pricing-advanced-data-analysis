@@ -1,0 +1,2 @@
+unique_properties,districts_covered,avg_price_pln,median_price_pln,sd_price_pln,p25_price_pln,p75_price_pln,p90_price_pln,avg_price_per_sqm,median_price_per_sqm,weighted_avg_price_per_sqm,avg_area_sqm,median_area_sqm,avg_rooms,avg_centre_distance_km
+12348,18,838137.0,744000.0,372521.0,600000.0,946281.0,1296930.0,15615.0,14998.0,15400.0,54.42,50.0,2.55,4.26

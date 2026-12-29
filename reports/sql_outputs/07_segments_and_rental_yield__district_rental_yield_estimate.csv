@@ -1,0 +1,19 @@
+district_number,district,sale_listings,rent_listings,median_sale_psqm,median_rent_psqm_mo,price_to_annual_rent_years,est_gross_rental_yield_pct
+16,Bieńczyce,308,83,14000.0,60.0,19.4,5.14
+13,Podgórze,996,810,16900.0,72.22,19.5,5.13
+9,Łagiewniki-Borek Fałęcki,107,71,14801.0,63.04,19.6,5.11
+11,Podgórze Duchackie,484,185,14236.0,59.5,19.9,5.02
+14,Czyżyny,296,263,16197.0,66.67,20.2,4.94
+15,Mistrzejowice,370,100,14408.0,58.82,20.4,4.9
+4,Prądnik Biały,1048,737,15000.0,60.61,20.6,4.85
+12,Bieżanów-Prokocim,561,191,13994.0,55.56,21.0,4.76
+8,Dębniki,779,603,15149.0,59.81,21.1,4.74
+18,Nowa Huta,495,121,13411.0,53.01,21.1,4.74
+3,Prądnik Czerwony,496,425,15119.0,59.41,21.2,4.72
+10,Swoszowice,142,59,14238.0,55.71,21.3,4.7
+5,Krowodrza,531,591,17224.0,67.14,21.4,4.68
+6,Bronowice,406,352,16627.0,62.56,22.1,4.52
+2,Grzegórzki,715,879,19600.0,72.37,22.6,4.43
+17,Wzgórza Krzesławickie,47,20,14225.0,49.99,23.7,4.22
+7,Zwierzyniec,250,296,17858.0,62.0,24.0,4.17
+1,Stare Miasto,961,965,19844.0,68.25,24.2,4.13

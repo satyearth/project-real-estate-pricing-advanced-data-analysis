@@ -1,0 +1,2 @@
+total_rows,unknown_building_type,pct_unknown_building_type,missing_floor,pct_missing_floor,missing_floor_count,missing_build_year,pct_missing_build_year,unknown_material,pct_unknown_material,unspecified_condition,pct_unspecified_condition,missing_elevator,flagged_physical_relists,flagged_psqm_outliers
+13963,2346.0,16.8,2817.0,20.17,233.0,2044.0,14.64,6074.0,43.5,9976.0,71.45,536.0,1615.0,356.0

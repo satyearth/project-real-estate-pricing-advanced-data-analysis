@@ -1,0 +1,33 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local DuckDB scratch / temp files
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+*.tmp
+*.log
+
+# Large local model artifacts (reproducible from notebooks/05)
+models/*.joblib
+models/*.pkl
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables & secrets
+.env
+.env.*
+kaggle.json

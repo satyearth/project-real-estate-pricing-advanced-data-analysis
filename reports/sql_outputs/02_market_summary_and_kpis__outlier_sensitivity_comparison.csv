@@ -1,0 +1,3 @@
+cohort,n_listings,mean_price_pln,median_price_pln,mean_psqm,median_psqm,sd_psqm
+All unique properties,12348,838137.0,744000.0,15615.0,14998.0,3839.0
+Excluding price/m² IQR outliers,12026,825505.0,737000.0,15312.0,14900.0,3403.0

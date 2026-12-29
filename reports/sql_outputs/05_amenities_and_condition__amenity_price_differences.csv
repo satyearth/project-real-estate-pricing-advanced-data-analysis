@@ -1,0 +1,11 @@
+amenity,status,listings,median_price_pln,median_psqm,avg_psqm,median_area_sqm,median_build_year
+has_balcony,Yes,7758,760000.0,14956.0,15534.0,52.0,2009.0
+has_balcony,No,4590,695000.0,15014.0,15752.0,47.0,1980.0
+has_elevator,Yes,5997,769000.0,15900.0,16519.0,49.6,2016.0
+has_elevator,No,5875,718000.0,14214.0,14715.0,51.7,1980.0
+has_parking_space,Yes,3863,780000.0,15035.0,15708.0,52.1,2010.0
+has_parking_space,No,8485,725000.0,14954.0,15573.0,49.2,1999.0
+has_security,Yes,856,795000.0,15573.0,16064.0,51.1,2013.0
+has_security,No,11492,739000.0,14968.0,15582.0,50.0,2002.0
+has_storage_room,Yes,5082,699000.0,14115.0,14586.0,51.0,1979.0
+has_storage_room,No,7266,770000.0,15755.0,16335.0,50.0,2015.0

@@ -1,0 +1,7 @@
+district_zone,n_districts,listings,listing_share_pct,median_price_pln,median_psqm,avg_psqm,avg_dist_km
+Central Core,2,2218,17.96,969000.0,18916.0,19171.0,1.47
+Inner West,3,1621,13.13,864000.0,16500.0,16630.0,3.47
+South & Vistula,3,2537,20.55,765000.0,15310.0,15627.0,3.64
+North,2,2177,17.63,719000.0,14459.0,14656.0,4.5
+East & Nowa Huta,5,2051,16.61,645000.0,13636.0,13841.0,6.81
+Outer South,3,1744,14.12,659000.0,13356.0,13417.0,6.12

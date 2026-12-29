@@ -1,0 +1,5 @@
+market,district_match_method,listing_count,pct_of_market
+rent,within_polygon,12526,99.94
+rent,nearest_border,8,0.06
+sale,within_polygon,28435,99.87
+sale,nearest_border,38,0.13

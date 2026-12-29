@@ -1,0 +1,5 @@
+size_segment,listing_count,listing_share_pct,avg_area_sqm,median_price_pln,avg_price_pln,median_price_per_sqm,avg_price_per_sqm,sd_price_per_sqm
+Compact (<40 m²),2978,24.12,33.9,559000.0,573448.0,16633.0,17028.0,3716.0
+Standard (40-59 m²),5617,45.49,49.4,720000.0,750676.0,14783.0,15257.0,3496.0
+Large (60-84 m²),2794,22.63,68.6,955000.0,1024515.0,13989.0,14916.0,3822.0
+XL (85+ m²),959,7.77,106.4,1518560.0,1629347.0,14286.0,15362.0,4936.0

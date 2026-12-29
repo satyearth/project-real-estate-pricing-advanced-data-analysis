@@ -1,0 +1,4 @@
+building_material,listings,share_pct,median_price_pln,median_psqm,avg_psqm,median_build_year
+brick,5836,47.26,799000.0,15928.0,16499.0,2007.0
+unknown,5356,43.38,720000.0,14725.0,15094.0,2010.0
+concrete_slab,1156,9.36,649000.0,13464.0,13570.0,1979.0
